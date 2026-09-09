@@ -12,8 +12,8 @@
 class OpenlistEpisodeRenamer < Formula
   desc "OpenList TV-series batch rename tool (Web UI, self-contained binary)"
   homepage "https://github.com/kobaridev/openlist-episode-renamer"
-  url "https://github.com/kobaridev/openlist-episode-renamer/releases/download/v0.0.17/openlist-episode-renamer-macos-arm64.tar.gz"
-  sha256 "5e7bf68cdcfab4e23c9e296a6b25632c63743f77c2b320166cfee84a670661dd"
+  url "https://github.com/kobaridev/openlist-episode-renamer/releases/download/v0.0.18/openlist-episode-renamer-macos-arm64.tar.gz"
+  sha256 "5792d6803fdc7fb638997fe3eb1115e6cb317e1a3bfaf129575ade23000a16cc"
 
   def install
     bin.install "openlist-episode-renamer"

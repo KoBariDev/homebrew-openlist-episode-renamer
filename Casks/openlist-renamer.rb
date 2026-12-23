@@ -9,7 +9,7 @@
 # 正式发布后这个 cask 才能装。
 cask "openlist-renamer" do
   version "3.5.0"
-  sha256 "fb8d5fa251d4577c97322c1cbc3e65dcdf369c9b5ef76c2012335e53476db121"
+  sha256 "985fa641cb8febd1c2dbf8be472878d31003e01adcdb8c84ed280567e7b579b6"
 
   url "https://github.com/kobaridev/openlist-episode-renamer-mobile/releases/download/v#{version}/OpenListRenamer-macos.zip"
   name "OpenList 影视重命名"
